@@ -1,0 +1,570 @@
+{
+ "3dcodeverse/3dcodeverse-2m": {
+  "sha": "88964f6df7af91e264ee02f5a42946bbd3132172",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "ACERobotics/ACE-Data-0": {
+  "sha": "490ef485529d2816746b9a9d5ea97fbba8205986",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "AiEDA/iDATA": {
+  "sha": "095591b95a517e465d7cec7385b2e4c4f4c389b8",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Anthropic/hh-rlhf": {
+  "sha": "09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "AquaV/genshin-voices-separated": {
+  "sha": "0eeb103d7a26f89fd9dd4c68e20bd9a9b720a834",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Battam/training-data-foundation": {
+  "sha": "6b1f268ded3840582aa998c4a5f98597880bc9e2",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Beifengdo/Electronic-Books": {
+  "sha": "b9f7462314731229b3fcfb7b7aa66f6feccfd7e0",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Benjy/typed_digital_signatures": {
+  "sha": "b2b7e3766c7b1a39430d44b9dbb96e915c819332",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "BitRobot/robomocap": {
+  "sha": "9f8bd3fef17c236fd6521e47dd7ba909d76bbe9d",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "CCTV-Vision-Team/pipeline-cctv-analytics": {
+  "sha": "4caf7e853644c340760fc0fe08d8b3c51c710296",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Dagonulca/figofigofigofigo": {
+  "sha": "a0e7b0f3ff20377e0ef1234f4ac8912a0af6bcbf",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Drakesuper/rodridre": {
+  "sha": "7faff65ced45b9291654a05d4d6031831ee773af",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Emmyc2/psp": {
+  "sha": "3b8f1728eb8cb532d5d246bbf5c4ba1747bbaa82",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Falcon79epok/symbion-multi-ohlcv": {
+  "sha": "f9f305098f55bcc02170c7e56b3e625e5207ed26",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HRDexDB/HRDexDB": {
+  "sha": "cf972925eab6645202b53e79385ea5ce84c787a6",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HennyPr/ps2_hf2": {
+  "sha": "6953042499b19e06370692840da6a2b22550a35b",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Houroux/polymarket-l2-history": {
+  "sha": "94ed4d38aebc7b481c0f13d2e2ca860c8dfdea01",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HuggingFaceFW/fineweb": {
+  "sha": "9bb295ddab0e05d785b879661af7260fed5140fc",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HuggingFaceFW/fineweb-2": {
+  "sha": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HuggingFaceFW/fineweb-edu": {
+  "sha": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HuggingFaceH4/MATH-500": {
+  "sha": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HuggingFaceH4/ultrachat_200k": {
+  "sha": "8049631c405ae6576f93f445c6b8166f76f5505a",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HuggingFaceM4/the_cauldron": {
+  "sha": "847a98a779b1652d65111daf20c972dfcd333605",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HuggingFaceTB/cosmopedia": {
+  "sha": "0ae6ec63f91742bd2d1eaef4f02232c55d719385",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "HuggingFaceTB/smoltalk": {
+  "sha": "5feaf2fd3ffca7c237fc38d1861bc30365d48ffa",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "IaLoverSpaghetti/LocaIAinHTML": {
+  "sha": "df26d77f9a1001b1e863d57574cc2031d611d9db",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Jiaxuannn/LLM-as-Reviewer": {
+  "sha": "5d05d35b2cdc380f4e46a88ee1b9484fe904df29",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "KakologArchives/KakologArchives": {
+  "sha": "055a63eac42b20c5780b5f7fc0fa21cce0a57f6f",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Kthera/pesoz": {
+  "sha": "15003298351b09de7dede7da853b9f1a54fefbfa",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "LindseyLarson3372/images": {
+  "sha": "93ed311b92f2774fac88d8c70b8e53d87dbb006e",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "MRSAudio/MRSAudio": {
+  "sha": "31b322b6e0850a34a2b1ee1eaba0bdaef8a24d7a",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Maximilians/ps2_hf1": {
+  "sha": "a72377e27aa8b3adf8fdad68bb14b10c4f5a5b70",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "McAuley-Lab/Amazon-Reviews-2023": {
+  "sha": "2b6d039ed471f2ba5fd2acb718bf33b0a7e5598e",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Mindykkyan/Taobao-ProductsAdsDB": {
+  "sha": "0ca7467e47d4b640d02d49f7350a899d442bc88b",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "OpenAssistant/oasst1": {
+  "sha": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Osamap3/PSP_ph": {
+  "sha": "64687265fd2deaaf51c0c4c8655cdd267e4ba7dd",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Rooftech650/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim": {
+  "sha": "10751f680a14c4a6aa970d43d1a65f86b0c63316",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Rowan/hellaswag": {
+  "sha": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "SWE-bench/SWE-bench": {
+  "sha": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "SWE-bench/SWE-bench_Verified": {
+  "sha": "78f471bf655a3137b2e8a75af1501690ec009ec3",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Salesforce/GiftEvalPretrain": {
+  "sha": "6830b624de7ed2b3d3e5b85bb6959d81dcc5d874",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Salesforce/wikitext": {
+  "sha": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Sharpa-Robotics/SharpaDex-v1.0": {
+  "sha": "549f933019c4bbe0c7fe3788c8a1a1005b88d9ef",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Skylion007/openwebtext": {
+  "sha": "79d93d786212f7344586290adb811d4ae6a1762c",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "SwayStar123/preprocessed_commoncatalog-cc-by": {
+  "sha": "f3c9f1c6ef0cd52a877b2039b0665d7b71f01dd9",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Symato/cc": {
+  "sha": "c0e1add8a2af3bcdf3ca481d91f6640fb3db7eba",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "TIGER-Lab/MMLU-Pro": {
+  "sha": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "VoiceOfML/VOMEBOOK": {
+  "sha": "d54e39b749cac1532ea0f29edaf33eadb1f79924",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "Winterllling/HF": {
+  "sha": "c43cb3489a17cfb0d4bbe6afde5b3bf19b640079",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "abisee/cnn_dailymail": {
+  "sha": "96df5e686bee6baa90b8bee7c28b81fa3fa6223d",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "actiquest-dev/tarakanov-notes": {
+  "sha": "8453e249899fdb1d1ad37d7a4c87be34f2d7b92c",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "agibot-world/AgiBotWorld2026": {
+  "sha": "95b159a10305a0385f369aba5d4b16242526d17b",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "ahashanahmed/csv": {
+  "sha": "de6402c3866ff3ea6181888034029a61f992f0ba",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "aisa-group/PostTrainBench-Trajectories": {
+  "sha": "4824f97e939859e4f0974ea919edb2040b83bcec",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "alexxhchen/comap-weibo-bilibili-data": {
+  "sha": "bab1bd3009b42ac1b4fdadb0689854fc65bfe800",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "allenai/MADLAD-400": {
+  "sha": "9d886a76bd8fa69b294f2dd3843dacb8388ee5a5",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "allenai/ai2_arc": {
+  "sha": "210d026faf9955653af8916fad021475a3f00453",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "allenai/c4": {
+  "sha": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "allenai/objaverse": {
+  "sha": "d77892b9b88fbd7967754d6f022fe8fe2bec15a9",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "allenai/openbookqa": {
+  "sha": "388097ea7776314e93a529163e0fea805b8a6454",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "allenai/winogrande": {
+  "sha": "01e74176c63542e6b0bcb004dcdea22d94fb67b5",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "andrelacerda23/cnpj-dados-receita-brasil-2026-12": {
+  "sha": "084a2491909454f8f740422ac38863305dee27e5",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "anisoleai/fineweb-tokenized": {
+  "sha": "ef1311f460b42138d7a2d18f51e9cc38cedda089",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "applied-ai-018/pretraining_v1-omega_books": {
+  "sha": "54b95f40c52b3d03bb07e672ab05a0e677d3e0a7",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "aps/super_glue": {
+  "sha": "3de24cf8022e94f4ee4b9d55a6f539891524d646",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "arvedo/librememo-v2-synth-factory": {
+  "sha": "1d41c489a07c1469e030d94ea0716578105aa0d1",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "axisrobotics/Franka-Datasets-v2": {
+  "sha": "04e9492fc1864aabc665540f60f30f5fdb225a2e",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "ayuo/hd_tmp": {
+  "sha": "025756a3564848d6f308cd7e9a74e4d912314434",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "banned-historical-archives/banned-historical-archives": {
+  "sha": "7ee825405a889ac77b0d404fac868f9813da0c83",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "bcv-commons/compact-alignments": {
+  "sha": "235e70c8bf7924ad06f27a051a9541fbdb68c567",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "bigcode/bigcodebench": {
+  "sha": "b74c0d0bf70d2c0bc459be537895cca163007f1a",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "btcusddata/binance-ai-data": {
+  "sha": "b853921f3166c186bceb83986979dd6a6a798cf5",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "cais/mmlu": {
+  "sha": "c30699e8356da336a370243923dbaf21066bb9fe",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "carlotabronze/sm-stuff": {
+  "sha": "009a2baf2184546519b82be3b99910a52106c958",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "challenge-2026/challenge_data": {
+  "sha": "3ea5d89d6ad6025841c736ecab6d7ab931fd87cf",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "databricks/databricks-dolly-15k": {
+  "sha": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "detection-datasets/coco": {
+  "sha": "cf0b22332314a937e9dc8a1957b21725430bb41d",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "eddmpython/dartlab-data": {
+  "sha": "58b391421329ac9d90bcdd58fbdbe2881a525d71",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "evaleval/EEE_datastore": {
+  "sha": "5dfcc6d120b3a216d155f0ff103ebf0a0dea768c",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "filapro/cad-recode-v1.5": {
+  "sha": "4696421935de9e9a71f1e092d8eee8b341d04619",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "google-research-datasets/mbpp": {
+  "sha": "4bb6404fdc6cacfda99d4ac4205087b89d32030c",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "google/IFEval": {
+  "sha": "966cd89545d6b6acfd7638bc708b98261ca58e84",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "google/boolq": {
+  "sha": "35b264d03638db9f4ce671b711558bf7ff0f80d5",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "google/fleurs": {
+  "sha": "70bb2e84b976b7e960aa89f1c648e09c59f894dd",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "gyung/LFM2-Terminal-SFT-Processed": {
+  "sha": "6f07860efa4e1fd66b2375b86d3fe42f895c08f2",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "hallucinations-leaderboard/results": {
+  "sha": "30f759225f89edcc18cb403b93f27bf4231223f7",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "harborframework/terminal-bench-science-lfs": {
+  "sha": "4c543b2d6a2cd597e3b409b026b345d1dc75565f",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "hssd/hssd-hab": {
+  "sha": "4369cb9876214c7fbebcf552eb532380e4d287e4",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "i998979/TransitApp": {
+  "sha": "969f75150f5ddc2c52f479ae69c9719bdeb7e561",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "ieasybooks-org/prophet-mosque-library": {
+  "sha": "fc5372ff6258e20d51c4ddf0b4326695675ef12c",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "ieasybooks-org/waqfeya-library": {
+  "sha": "6baff87f74cd3c53a6f3495d25c55b706cb55af8",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "inria-soda/tabular-benchmark": {
+  "sha": "8d0ff9103525b7e3579b180230fddb3186258301",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "jat-project/jat-dataset-tokenized": {
+  "sha": "3711fdaec69f2d8d7b67feff4ff3086259063eac",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "jinofy-corp/jora_corpus2_tokenized_128k": {
+  "sha": "bf20bef29ec0d6c597fd3e209a8651417aa8a5b8",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "jzr99/mesh4d_dataset": {
+  "sha": "b735f4b301e4466915235c735a6b7154b43cebaa",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "k9cli/video-vec2wav2-tokenizer": {
+  "sha": "c9052ed00574099c1e109380abf296a6d3576e90",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "k9cli/video-vec2wav2-tokenizer-2": {
+  "sha": "1a57c4926005dc9914980ee05ee2ead62ccb5f8f",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "ksolovev/fine-news": {
+  "sha": "7a841090e69f3c58a9e04b0c39213d879af68e8a",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "linxy/USDT-M_Perpetual_Futures": {
+  "sha": "d2babddf1e0c7ccad6722d8464ab89573b9a431c",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "lmarena-ai/leaderboard-dataset": {
+  "sha": "70449207fc59b03d3f41b4ad976e4f849596d83f",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "m-a-p/FineFineWeb": {
+  "sha": "7fd92dc825a75cbff271a5a52eea0eda91a2c112",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "mlfoundations/MINT-1T-HTML": {
+  "sha": "906a8b85cea61198ff7339c4dd711ad0b5361847",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "nicoboou/IDRCell100k": {
+  "sha": "ba8b95954a27cac131902c2154083a5f02e14b8e",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "nmasi/era5": {
+  "sha": "b673f560d8e8a91e6aba312b26b17e755c004b08",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "nvidia/PhysicalAI-Robotics-GR00T-X-Embodiment-Sim": {
+  "sha": "ea7ac0b68f87da62f1e726771bba0fe74300802f",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "nvidia/USDCraft-Daily-10K": {
+  "sha": "f798edbf3bbb97f9befe4c0d9fa5fccc799809bf",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "nvidia/simready-assets": {
+  "sha": "c87614185fef57102b9c9dc1d44b5fa7a2a5d844",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "nyu-mll/glue": {
+  "sha": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "open-r1/OpenR1-Math-220k": {
+  "sha": "e4e141ec9dea9f8326f4d347be56105859b2bd68",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "openai/gsm8k": {
+  "sha": "740312add88f781978c0658806c59bc2815b9866",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "openai/openai_humaneval": {
+  "sha": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "openslr/librispeech_asr": {
+  "sha": "71cacbfb7e2354c4226d01e70d77d5fca3d04ba1",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "pablerdo/koichi_eval_data": {
+  "sha": "0dbbf95ee0f1ccbf43aed91466a6ac1bb08064eb",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "pjpjq/blofin-oi-data": {
+  "sha": "2b6a7585c834e4bf9d2e8bc8b42a37dfdd9cf377",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "pjpjq/bybit-oi-ws-data": {
+  "sha": "201519a9e9e472c4aa4ca3c924759e48faecd1bd",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "prasadonly/webtoepub-library": {
+  "sha": "3e9fbe9a3bc773d9465432f57e2a61e7aebb62fc",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "rajpurkar/squad": {
+  "sha": "7b6d24c440a36b6815f21b70d25016731768db1f",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "roisincrtai/ptb-xl-1.0.3": {
+  "sha": "8caff550132c41fe8cf8a9bcf9b2d0300263b725",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "roneneldan/TinyStories": {
+  "sha": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "ryanmarten/OpenThoughts-1k-sample": {
+  "sha": "a82400884621626d41bef89b7604f8054e7e00e0",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "sanket3dx/medicine_db": {
+  "sha": "3e3b33a30666c12e00e0f005a97217ef9d090dfc",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "spark-school/school-corpus": {
+  "sha": "9cf1c008ba1dedd7de5651be138b3135e7abeb47",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "stanfordnlp/imdb": {
+  "sha": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "superkaiba1/explore-persona-space-data": {
+  "sha": "f97e70565579ff9cc3f6d3076f3f14d90a793a46",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "tasl-lab/uniocc": {
+  "sha": "e81775b36e376f591a1145ca054b72fd541a67eb",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "tatsu-lab/alpaca": {
+  "sha": "dce01c9b08f87459cf36a430d809084718273017",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "trentmkelly/polymarket_historical_data": {
+  "sha": "933fd74885e35eb8cd1215dbb6d9ccf779988a0d",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "truthfulqa/truthful_qa": {
+  "sha": "741b8276f2d1982aa3d5b832d3ee81ed3b896490",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "uoft-cs/cifar10": {
+  "sha": "0b2714987fa478483af9968de7c934580d0bb9a2",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "updatebao/geonamebase_1": {
+  "sha": "890fdab12391217536f563b7d4a9f728dce16b1d",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "visionhdstream/data-vision-02": {
+  "sha": "c9d0d69db5dcbe409c13555f781c5bf42e2ec07b",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "wamaraga/nisamina-garifuna-cab-tts": {
+  "sha": "dd83d64948280c6996919c755f5420685bff5ed6",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "wegrthj/e94fjt-qi9l-data": {
+  "sha": "719087c2a809279d2716adfb7e044a4bb294149a",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "wegrthj/l36l5h-qi9l-data": {
+  "sha": "8e7e4422505a7a1c4f0f9b302800b1de8360078f",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "wegrthj/l36l5h-v654-raw": {
+  "sha": "a57250c8b312220d6bb219b58c8045163d4b2189",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "wei82/precancer-omics-data": {
+  "sha": "bbace4982e1035816e5e92571bcb21d45ef3dc89",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "wikimedia/wikipedia": {
+  "sha": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "willi19/autodex-gallery": {
+  "sha": "4d9212eeaf3892e260289078c2190076b9a6ae3a",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "world-igr-plum/regions": {
+  "sha": "f15723da1af8e80ab4eeff9c8d92d030875e981e",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "xlangai/osworld_v2_assets": {
+  "sha": "3a140a3df8f351b22bb5b9526846f078e738777f",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "xlangai/ubuntu_osworld_file_cache": {
+  "sha": "e28460ae734cb1b33901d232cef8747c20ccd677",
+  "checked_at": "2026-12-22T17:16:37Z"
+ },
+ "ylecun/mnist": {
+  "sha": "77f3279092a1c1579b2250db8eafed0ad422088c",
+  "checked_at": "2026-12-22T17:16:37Z"
+ }
+}
