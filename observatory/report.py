@@ -148,6 +148,8 @@ def markdown(run: dict[str, Any]) -> str:
 
 
 def page(title: str, body: str, up: str = "") -> str:
+    # The site is also shown inside a frame (Hugging Face Space), where other sites refuse to load.
+    body = body.replace('<a href="https://', '<a target="_blank" rel="noopener" href="https://')
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><link rel="alternate" type="application/atom+xml" title="Themis Observatory" href="{up}feed.xml">

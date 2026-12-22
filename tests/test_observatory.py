@@ -334,6 +334,7 @@ def test_hostile_names_are_escaped(tmp_path):
     build(tmp_path)
     text = (tmp_path / "site/datasets/u--d.html").read_text()
     assert "<script>alert" not in text and "&lt;script&gt;" in text
+    assert '<a target="_blank" rel="noopener" href="https://huggingface.co/datasets/u/d"' in text
     ET.parse(tmp_path / "site/feed.xml")
     entry = ET.parse(tmp_path / "site/datasets/u--d.xml").find("{*}entry/{*}title")
     assert "Data files replaced: 1" in entry.text
